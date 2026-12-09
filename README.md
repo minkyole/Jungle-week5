@@ -35,11 +35,11 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[프레임 시작] --> B[움직인 물체만 BVH Refit]
-    B --> C[BVH 절두체 순회<br/>평면 마스크]
-    C --> D[HZB 오클루전 테스트]
-    D --> E[보이는 메시만 수집]
-    E --> F[캐시된 상태로 Draw]
+    A[프레임 시작] --> B[움직인 물체만<br/>BVH Refit]
+    B --> C[BVH 절두체<br/>순회<br/>평면 마스크]
+    C --> D[HZB 오클루전<br/>테스트]
+    D --> E[보이는 메시만<br/>수집]
+    E --> F[캐시된 상태로<br/>Draw]
 ```
 
 ## 🚀 빌드 및 실행
