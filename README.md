@@ -33,6 +33,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[프레임 시작] --> B[움직인 물체만 BVH Refit]
     B --> C[BVH 절두체 순회<br/>평면 마스크]
