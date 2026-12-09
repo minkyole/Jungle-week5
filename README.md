@@ -22,11 +22,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🌳 | **컬링** | BVH 기반 절두체 컬링 · 피킹, 평면 마스크 컬링, HZB 오클루전 컬링 |
-| 💾 | **캐시 최적화** | World Matrix · AABB · 텍스처 · 샘플러 캐시, 움직였을 때만 Refit |
-| 📊 | **프로파일링** | `ScopeCycleCounter`, Tracy 구간 · 플롯, Stat 표시 |
+| 🌳 | **컬⁠링** | BVH 기⁠반 절⁠두⁠체 컬⁠링 · 피⁠킹, 평⁠면 마⁠스⁠크 컬⁠링, HZB 오⁠클⁠루⁠전 컬⁠링 |
+| 💾 | **캐⁠시 최⁠적⁠화** | World Matrix · AABB · 텍⁠스⁠처 · 샘⁠플⁠러 캐⁠시, 움⁠직⁠였⁠을 때⁠만 Refit |
+| 📊 | **프⁠로⁠파⁠일⁠링** | `ScopeCycleCounter`, Tracy 구⁠간 · 플⁠롯, Stat 표⁠시 |
 
 > 📂 **주요 파일:** `FBVH.*`, `FFrustum.h`, `UStaticMeshComponent.cpp`, `Renderer.cpp`
 
@@ -48,9 +48,9 @@ flowchart TD
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| ppika-chu, minkyole, VirtualExplorer7613, dev-ghlee | 26개 (merge 제외) |
+| ppika-chu, minkyole, VirtualExplorer7613, dev-ghlee | 26개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week5/releases/tag/v1.0)
 
